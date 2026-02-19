@@ -1,0 +1,165 @@
+
+  .footer {
+    background-color: $seccond__dark-navy;
+    &__container {
+      padding-top: 35px;
+      padding-bottom: 32px;
+      @include df-row-between-center;
+      gap: 85px;
+    }
+    &__left-box {
+      @include df-row-center-center;
+      gap: 41.44px;
+    }
+    &__logo-link {
+    }
+    &__logo-image {
+    }
+    &__nav {
+    }
+    &__list {
+      @include df-row-center-center;
+      gap: 16px;
+    }
+    &__lists {
+      text-align: center;
+    }
+    &__links {
+      color: $dim__grey;
+      font-family: "Space Mono";
+      font-weight: 700;
+      font-size: 15px;
+      text-align: center;
+      line-height: 25px;
+      letter-spacing: 0px;
+      &:hover {
+        transition: 450ms ease all;
+        color: $yellow;
+      }
+    }
+    &__links-texts {
+    }
+    &__box {
+    }
+    &__box-list {
+      @include df-row-between-center;
+      gap: 24px;
+    }
+    &__box-lists {
+    }
+    &__box-links {
+    }
+    &__images {
+    }
+  }
+
+@media (max-width: 1024px) {
+  .footer {
+    background-color: $seccond__dark-navy;
+    &__container {
+      padding-top: 35px;
+      padding-bottom: 32px;
+      @include df-row-between-center;
+      gap: 85px;
+    }
+    &__left-box {
+      @include df-row-center-center;
+      gap: 41.44px;
+    }
+    &__logo-link {
+    }
+    &__logo-image {
+    }
+    &__nav {
+    }
+    &__list {
+      @include df-row-center-center;
+      gap: 16px;
+    }
+    &__lists {
+      text-align: center;
+    }
+    &__links {
+      color: $dim__grey;
+      font-family: "Space Mono";
+      font-weight: 700;
+      font-size: 15px;
+      text-align: center;
+      line-height: 25px;
+      letter-spacing: 0px;
+      &:hover {
+        transition: 450ms ease all;
+        color: $yellow;
+      }
+    }
+    &__links-texts {
+    }
+    &__box {
+    }
+    &__box-list {
+      @include df-row-between-center;
+      gap: 24px;
+    }
+    &__box-lists {
+    }
+    &__box-links {
+    }
+    &__images {
+    }
+  }
+}
+@media (max-width: 767px) {
+  .footer {
+    background-color: $seccond__dark-navy;
+    &__container {
+      padding-top: 64px;
+      padding-bottom: 88px;
+      @include df-column-center-center;
+      gap: 85px;
+    }
+    &__left-box {
+      @include df-column-center-center;
+      gap: 41.44px;
+    }
+    &__logo-link {
+    }
+    &__logo-image {
+    }
+    &__nav {
+    }
+    &__list {
+      @include df-column-center-center;
+      gap: 16px;
+    }
+    &__lists {
+      text-align: center;
+    }
+    &__links {
+      color: $dim__grey;
+      font-family: "Space Mono";
+      font-weight: 700;
+      font-size: 15px;
+      text-align: center;
+      line-height: 25px;
+      letter-spacing: 0px;
+      &:hover {
+        transition: 450ms ease all;
+        color: $yellow;
+      }
+    }
+    &__links-texts {
+    }
+    &__box {
+    }
+    &__box-list {
+      @include df-row-between-center;
+      gap: 24px;
+    }
+    &__box-lists {
+    }
+    &__box-links {
+    }
+    &__images {
+    }
+  }
+}

@@ -1,0 +1,146 @@
+  .values {
+    padding-top: 120px;
+    &__container {
+      @include df-row-center-center;
+      text-align: center;
+      gap: 56px;
+    }
+    &__title2 {
+      font-family: "Space Mono";
+      font-weight: 700;
+      font-size: 32px;
+      line-height: 32px;
+      letter-spacing: -1.43px;
+      text-align: center;
+      color: $dark__navy;
+      padding-bottom: 48px
+    }
+    &__boxes {
+      @include df-column-center-center;
+      gap: 21px;
+    }
+    &__images {
+      width: 240px;
+      height: 288px;
+    }
+
+    &__titles {
+      font-family: "Space Mono";
+      font-weight: 700;
+      font-size: 24px;
+      line-height: 28px;
+      letter-spacing: -1.07px;
+      text-align: center;
+      color: $dark__navy;
+    }
+
+    &__texts {
+      color: $dim__grey;
+      font-family: "Lexend Deca";
+      font-weight: 400;
+      font-size: 15px;
+      line-height: 25px;
+      letter-spacing: 0px;
+      text-align: center;
+      margin: 0px 12%;
+      width: 75%;
+    }
+  }
+@media (max-width: 1024px) {
+  .values {
+    padding-top: 120px;
+    &__container {
+      @include df-column-center-center;
+      text-align: center;
+      gap: 56px;
+    }
+    &__title2 {
+      font-family: "Space Mono";
+      font-weight: 700;
+      font-size: 32px;
+      line-height: 32px;
+      letter-spacing: -1.43px;
+      text-align: center;
+      color: $dark__navy;
+    }
+    &__boxes {
+      @include df-column-center-center;
+      gap: 21px;
+    }
+    &__images {
+      width: 240px;
+      height: 288px;
+    }
+
+    &__titles {
+      font-family: "Space Mono";
+      font-weight: 700;
+      font-size: 24px;
+      line-height: 28px;
+      letter-spacing: -1.07px;
+      text-align: center;
+      color: $dark__navy;
+    }
+
+    &__texts {
+      color: $dim__grey;
+      font-family: "Lexend Deca";
+      font-weight: 400;
+      font-size: 15px;
+      line-height: 25px;
+      letter-spacing: 0px;
+      text-align: center;
+      margin: 0px 12%;
+      width: 75%;
+    }
+  }
+}
+@media (max-width: 767px) {
+  .values {
+    padding-top: 120px;
+    &__container {
+      @include df-column-center-center;
+      text-align: center;
+      gap: 56px;
+    }
+    &__title2 {
+      font-family: "Space Mono";
+      font-weight: 700;
+      font-size: 32px;
+      line-height: 32px;
+      letter-spacing: -1.43px;
+      text-align: center;
+      color: $dark__navy;
+    }
+    &__boxes {
+      @include df-column-center-center;
+      gap: 21px;
+    }
+    &__images {
+      width: 240px;
+      height: 288px;
+    }
+
+    &__titles {
+      font-family: "Space Mono";
+      font-weight: 700;
+      font-size: 24px;
+      line-height: 28px;
+      letter-spacing: -1.07px;
+      text-align: center;
+      color: $dark__navy;
+    }
+
+    &__texts {
+      color: $dim__grey;
+      font-family: "Lexend Deca";
+      font-weight: 400;
+      font-size: 15px;
+      line-height: 25px;
+      letter-spacing: 0px;
+      text-align: center;
+      margin: 0px 12%;
+      width: 75%;
+    }
+  }
+}

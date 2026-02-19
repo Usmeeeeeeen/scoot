@@ -1,0 +1,213 @@
+.map {
+  padding-top: 120px;
+  &__container {
+    @include df-column-center-center;
+  }
+  &_title {
+    width: 351px;
+    font-family: "Space Mono";
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 48px;
+    letter-spacing: -2.14px;
+    color: $dark__navy;
+  }
+  &__images {
+    width: 100%;
+    display: block;
+  }
+  &__images-tb {
+    display: none;
+    width: 100%;
+  }
+  &__images-mb {
+    display: none;
+    width: 100%;
+  }
+  &__mid-box {
+    padding: 40px 0px 72px 0px;
+    @include df-column-center-center;
+    width: 90%;
+  }
+  &__list {
+    @include df-column-center-center;
+    display: none;
+    width: 90%;
+    gap: 16px;
+  }
+  &__lists {
+    @include template__button;
+    width: 90%;
+    background-color: #fcb72b26;
+    border: #fcb72b26;
+  }
+  &__texts {
+    color: $dark__navy;
+    font-family: "Space Mono";
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 48px;
+    letter-spacing: -2.14px;
+    text-align: center;
+  }
+  &__bottom-box {
+    @include df-row-center-center;
+    gap: 105px;
+  }
+  &__text {
+    width: 445px;
+    font-family: "Lexend Deca";
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 25px;
+    letter-spacing: 0px;
+    color: $dim__grey;
+  }
+  &__btn {
+    @include template__button;
+  }
+}
+@media (max-width: 1024px) {
+  .map {
+    padding-top: 144px;
+    &__container {
+      @include df-column-center-center;
+    }
+    &_title {
+      width: 457px;
+      font-family: "Space Mono";
+      font-weight: 700;
+      font-size: 48px;
+      line-height: 48px;
+      letter-spacing: -2.14px;
+      text-align: center;
+      color: $dark__navy;
+    }
+    &__images {
+      width: 100%;
+      display: none;
+    }
+    &__images-tb {
+      width: 100%;
+      display: block;
+    }
+    &__images-mb {
+      display: none;
+      width: 100%;
+    }
+    &__mid-box {
+      padding: 40px 0px 72px 0px;
+      @include df-column-center-center;
+      width: 90%;
+    }
+    &__list {
+      @include df-column-center-center;
+      display: none;
+      width: 90%;
+      gap: 16px;
+    }
+    &__lists {
+      @include template__button;
+      width: 90%;
+      background-color: #fcb72b26;
+      border: #fcb72b26;
+    }
+    &__texts {
+      color: $dark__navy;
+      font-family: "Space Mono";
+      font-weight: 700;
+      font-size: 48px;
+      line-height: 48px;
+      letter-spacing: -2.14px;
+      text-align: center;
+    }
+    &__bottom-box {
+      @include df-column-center-center;
+      gap: 40px;
+    }
+    &__text {
+      width: 573px;
+      font-family: "Lexend Deca";
+      font-weight: 400;
+      font-size: 15px;
+      line-height: 25px;
+      letter-spacing: 0px;
+      text-align: center;
+
+      color: $dim__grey;
+    }
+    &__btn {
+      @include template__button;
+    }
+  }
+}
+@media (max-width: 767px) {
+  .map {
+    padding-top: 72px;
+    &__container {
+      @include df-column-center-center;
+    }
+    &_title {
+      font-family: "Space Mono";
+      font-weight: 700;
+      font-size: 32px;
+      line-height: 32px;
+      letter-spacing: -1.43px;
+      text-align: center;
+      color: $dark__navy;
+    }
+    &__images {
+      width: 100%;
+      display: none;
+    }
+    &__images-tb {
+      width: 100%;
+      display: none;
+    }
+    &__images-mb {
+      width: 100%;
+      display: block;
+    }
+    &__mid-box {
+      padding: 40px 0px 72px 0px;
+      @include df-column-center-center;
+      width: 90%;
+    }
+    &__list {
+      width: 90%;
+      @include df-column-center-center;
+      gap: 16px;
+    }
+    &__lists {
+      @include template__button;
+      width: 90%;
+      background-color: #fcb72b26;
+      border: #fcb72b26;
+    }
+    &__texts {
+      color: $dark__navy;
+      font-family: "Space Mono";
+      font-weight: 700;
+      font-size: 24px;
+      line-height: 28px;
+      letter-spacing: -1.07px;
+      text-align: center;
+    }
+    &__bottom-box {
+      @include df-column-center-center;
+      gap: 32px;
+    }
+    &__text {
+      font-family: "Lexend Deca";
+      font-weight: 400;
+      font-size: 15px;
+      line-height: 25px;
+      letter-spacing: 0px;
+      text-align: center;
+      color: $dim__grey;
+    }
+    &__btn {
+      @include template__button;
+    }
+  }
+}
